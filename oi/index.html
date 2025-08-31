@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Puding Lezat - Resep & Pemesanan</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        .hero-bg {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('data:image/jpeg;base64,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');
+            background-size: cover;
+            background-position: center;
+        }
+        .pudding-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .pudding-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+        .step-number {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg fixed w-full z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <span class="text-2xl font-bold text-purple-600">🍮 PudingLezat</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="text-gray-700 hover:text-purple-600 transition">Home</a>
+                    <a href="#resep" class="text-gray-700 hover:text-purple-600 transition">Resep</a>
+                    <a href="#menu" class="text-gray-700 hover:text-purple-600 transition">Menu</a>
+                    <a href="#pesan" class="bg-purple-600 text-white px-6 py-2 rounded-full hover:bg-purple-700 transition">Pesan Sekarang</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-bg text-white pt-24 pb-20 md:pt-32 md:pb-28">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6">Kreasi Puding Lezat Tak Terlupakan</h1>
+            <p class="text-xl md:text-2xl mb-8">Temukan resep rahasia dan pesan puding premium kami</p>
+            <a href="#menu" class="bg-white text-purple-600 px-8 py-4 rounded-full text-lg font-semibold hover:bg-gray-100 transition inline-block">
+                Lihat Menu <i class="fas fa-arrow-right ml-2"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- Bahan & Alat Section -->
+    <section id="resep" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Bahan & Alat untuk Puding Sempurna</h2>
+                <p class="text-lg text-gray-600">Persiapkan segala yang diperlukan untuk membuat puding lezat</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12 mb-20">
+                <div>
+                    <h3 class="text-2xl font-bold text-purple-600 mb-6">🥄 Bahan-Bahan</h3>
+                    <ul class="space-y-4 text-gray-700">
+                        <li class="flex items-center">
+                            <span class="w-2 h-2 bg-purple-600 rounded-full mr-3"></span>
+                            Satu bungkus agar rasa
+                        </li>
+                        <li class="flex items-center">
+                            <span class="w-2 h-2 bg-purple-600 rounded-full mr-3"></span>
+                            Satu kaleng susu kental manis cokelat
+                        </li>
+                        <li class="flex items-center">
+                            <span class="w-2 h-2 bg-purple-600 rounded-full mr-3"></span>
+                            Tiga sampai empat sendok makan gula pasir
+                        </li>
+                        <li class="flex items-center">
+                            <span class="w-2 h-2 bg-purple-600 rounded-full mr-3"></span>
+                           Satu sendok makan tepung maizena 
+                        </li>
+                        <li class="flex items-center">
+                            <span class="w-2 h-2 bg-purple-600 rounded-full mr-3"></span>
+                           Satu setengah sendok makan cokelat bubuk
+                        </li>
+                        <li class="flex items-center">
+                            <span class="w-2 h-2 bg-purple-600 rounded-full mr-3"></span>
+                           Seribu dua ratus ml air
+                        </li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-2xl font-bold text-purple-600 mb-6">🔧 Alat-Alat</h3>
+                    <ul class="space-y-4 text-gray-700">
+                        <li class="flex items-center">
+                            <span class="w-2 h-2 bg-purple-600 rounded-full mr-3"></span>
+                            Panci stainless steel
+                        </li>
+                        <li class="flex items-center">
+                            <span class="w-2 h-2 bg-purple-600 rounded-full mr-3"></span>
+                           Centong
+                        </li>
+                        <li class="flex items-center">
+                            <span class="w-2 h-2 bg-purple-600 rounded-full mr-3"></span>
+                            Wadah Puding
+                        </li>
+                        <li class="flex items-center">
+                            <span class="w-2 h-2 bg-purple-600 rounded-full mr-3"></span>
+                            Kompor
+                        </li>
+                        <li class="flex items-center">
+                            <span class="w-2 h-2 bg-purple-600 rounded-full mr-3"></span>
+                           Kocokan Telur
+                        </li>
+                        <li class="flex items-center">
+                            <span class="w-2 h-2 bg-purple-600 rounded-full mr-3"></span>
+                           Teko 
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Langkah-Langkah -->
+            <div>
+                <h3 class="text-2xl md:text-3xl font-bold text-center text-gray-800 mb-12">📝 Langkah Pembuatan</h3>
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div class="bg-gray-50 p-6 rounded-lg text-center">
+                        <div class="step-number rounded-full text-white flex items-center justify-center mx-auto mb-4">
+                            <span class="text-xl font-bold">1</span>
+                        </div>
+                        <h4 class="font-semibold text-gray-800 mb-2">Campur Bahan</h4>
+                        <p class="text-gray-600 text-sm">Campur semua bahan kering dalam panci, aduk rata</p>
+                    </div>
+                    
+                    <div class="bg-gray-50 p-6 rounded-lg text-center">
+                        <div class="step-number rounded-full text-white flex items-center justify-center mx-auto mb-4">
+                            <span class="text-xl font-bold">2</span>
+                        </div>
+                        <h4 class="font-semibold text-gray-800 mb-2">Panaskan</h4>
+                        <p class="text-gray-600 text-sm">Tambahkan air, panaskan sambil diaduk sampai mendidih</p>
+                    </div>
+                    
+                    <div class="bg-gray-50 p-6 rounded-lg text-center">
+                        <div class="step-number rounded-full text-white flex items-center justify-center mx-auto mb-4">
+                            <span class="text-xl font-bold">3</span>
+                        </div>
+                        <h4 class="font-semibold text-gray-800 mb-2">Tuang ke Cetakan</h4>
+                        <p class="text-gray-600 text-sm">Tuang puding ke cetakan, diamkan sampai uap hilang</p>
+                    </div>
+                    
+                    <div class="bg-gray-50 p-6 rounded-lg text-center">
+                        <div class="step-number rounded-full text-white flex items-center justify-center mx-auto mb-4">
+                            <span class="text-xl font-bold">4</span>
+                        </div>
+                        <h4 class="font-semibold text-gray-800 mb-2">Dinginkan</h4>
+                        <p class="text-gray-600 text-sm">Masukkan kulkas minimal 4 jam sampai  sempurna</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Puding Section -->
+    <section id="menu" class="py-20 bg-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">🍮 Menu Puding Premium</h2>
+                <p class="text-lg text-gray-600">Pilih varian puding favorit Anda</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Puding Coklat -->
+                <div class="pudding-card bg-white rounded-xl shadow-md overflow-hidden">
+                    <div class="relative">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/9de1235e-89a0-45f8-aa30-156509f37132.png" alt="Puding coklat premium dengan taburan serutan coklat dan beri segar di atasnya" class="w-full h-48 object-cover" onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'w-full h-48 bg-gradient-to-r from-yellow-600 to-brown-800 flex items-center justify-center\'><span class=\'text-white text-lg font-semibold\'>Puding Coklat Premium</span></div>'">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Puding Coklat Premium</h3>
+                        <p class="text-gray-600 mb-4">Rasa coklat yang kaya dengan tekstur lembut dan creamy</p>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-2xl font-bold text-purple-600">Rp 25.000</span>
+                            <div class="flex items-center space-x-2">
+                                <button onclick="decrement('chocolate')" class="w-8 h-8 bg-gray-200 rounded-full flex items-center justify-center hover:bg-gray-300">-</button>
+                                <input type="number" id="chocolate-qty" value="0" min="0" class="w-12 text-center border border-gray-300 rounded-md py-1">
+                                <button onclick="increment('chocolate')" class="w-8 h-8 bg-gray-200 rounded-full flex items-center justify-center hover:bg-gray-300">+</button>
+                            </div>
+                        </div>
+                        <button onclick="addToCart('chocolate')" class="w-full bg-purple-600 text-white py-2 rounded-lg hover:bg-purple-700 transition">
+                            Tambah ke Keranjang
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Puding Vanilla -->
+                <div class="pudding-card bg-white rounded-xl shadow-md overflow-hidden">
+                    <div class="relative">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/047df608-a4b9-45bd-bc42-f50656cce95e.png" alt="Puding vanilla lembut dengan lapisan karamel dan buah-buahan segar sebagai hiasan" class="w-full h-48 object-cover" onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'w-full h-48 bg-gradient-to-r from-cream-300 to-yellow-200 flex items-center justify-center\'><span class=\'text-gray-800 text-lg font-semibold\'>Puding Vanilla</span></div>'">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Puding Vanilla</h3>
+                        <p class="text-gray-600 mb-4">Aroma vanilla alami dengan rasa manis yang pas</p>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-2xl font-bold text-purple-600">Rp 20.000</span>
+                            <div class="flex items-center space-x-2">
+                                <button onclick="decrement('vanilla')" class="w-8 h-8 bg-gray-200 rounded-full flex items-center justify-center hover:bg-gray-300">-</button>
+                                <input type="number" id="vanilla-qty" value="0" min="0" class="w-12 text-center border border-gray-300 rounded-md py-1">
+                                <button onclick="increment('vanilla')" class="w-8 h-8 bg-gray-200 rounded-full flex items-center justify-center hover:bg-gray-300">+</button>
+                            </div>
+                        </div>
+                        <button onclick="addToCart('vanilla')" class="w-full bg-purple-600 text-white py-2 rounded-lg hover:bg-purple-700 transition">
+                            Tambah ke Keranjang
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Puding Stroberi -->
+                <div class="pudding-card bg-white rounded-xl shadow-md overflow-hidden">
+                    <div class="relative">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/fdcc2a93-b4f5-4661-817c-3c840c1356a7.png" alt="Puding stroberi segar dengan potongan buah stroberi dan daun mint sebagai garnish" class="w-full h-48 object-cover" onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'w-full h-48 bg-gradient-to-r from-pink-400 to-red-500 flex items-center justify-center\'><span class=\'text-white text-lg font-semibold\'>Puding Stroberi</span></div>'">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Puding Stroberi</h3>
+                        <p class="text-gray-600 mb-4">Segar dan manis dengan rasa buah stroberi asli</p>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-2xl font-bold text-purple-600">Rp 22.000</span>
+                            <div class="flex items-center space-x-2">
+                                <button onclick="decrement('strawberry')" class="w-8 h-8 bg-gray-200 rounded-full flex items-center justify-center hover:bg-gray-300">-</button>
+                                <input type="number" id="strawberry-qty" value="0" min="0" class="w-12 text-center border border-gray-300 rounded-md py-1">
+                                <button onclick="increment('strawberry')" class="w-8 h-8 bg-gray-200 rounded-full flex items-center justify-center hover:bg-gray-300">+</button>
+                            </div>
+                        </div>
+                        <button onclick="addToCart('strawberry')" class="w-full bg-purple-600 text-white py-2 rounded-lg hover:bg-purple-700 transition">
+                            Tambah ke Keranjang
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart & Order Section -->
+    <section id="pesan" class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">🛒 Keranjang Pesanan</h2>
+                <p class="text-lg text-gray-600">Review pesanan Anda sebelum mengirim</p>
+            </div>
+
+            <div class="bg-gray-50 rounded-xl p-6 mb-8">
+                <h3 class="text-xl font-semibold text-gray-800 mb-4">Items dalam Keranjang:</h3>
+                <div id="cart-items" class="space-y-3">
+                    <p class="text-gray-600 text-center">Keranjang masih kosong</p>
+                </div>
+                <div id="cart-total" class="mt-6 pt-4 border-t border-gray-200 hidden">
+                    <div class="flex justify-between items-center">
+                        <span class="text-lg font-semibold">Total:</span>
+                        <span id="total-price" class="text-2xl font-bold text-purple-600">Rp 0</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white border border-gray-200 rounded-xl p-6">
+                <h3 class="text-xl font-semibold text-gray-800 mb-6">Informasi Pengiriman:</h3>
+                <div class="grid md:grid-cols-2 gap-6 mb-6">
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Nama Lengkap</label>
+                        <input type="text" id="customer-name" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-600 focus:border-transparent" placeholder="Masukkan nama Anda">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Nomor WhatsApp</label>
+                        <input type="tel" id="customer-phone" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-600 focus:border-transparent" placeholder="Contoh: 081234567890">
+                    </div>
+                </div>
+                <div class="mb-6">
+                    <label class="block text-sm font-medium text-gray-700 mb-2">Alamat Pengiriman</label>
+                    <textarea id="customer-address" rows="3" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-600 focus:border-transparent" placeholder="Masukkan alamat lengkap pengiriman"></textarea>
+                </div>
+                <button onclick="sendOrder()" class="w-full bg-green-600 text-white py-3 px-6 rounded-lg hover:bg-green-700 transition font-semibold text-lg">
+                    Kirim Pesanan ke WhatsApp <i class="fab fa-whatsapp ml-2"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h3 class="text-2xl font-bold mb-4">🍮 PudingLezat</h3>
+                <p class="text-gray-400 mb-6">Menyajikan puding terlezat dengan cita rasa premium</p>
+                <div class="flex justify-center space-x-6 mb-8">
+                    <a href="#" class="text-gray-400 hover:text-white transition">
+                        <i class="fab fa-instagram text-2xl"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition">
+                        <i class="fab fa-facebook text-2xl"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition">
+                        <i class="fab fa-whatsapp text-2xl"></i>
+                    </a>
+                </div>
+                <p class="text-gray-400 text-sm">© 2024 PudingLezat. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        let cart = {
+            chocolate: { name: "Puding Coklat Premium", price: 25000, qty: 0 },
+            vanilla: { name: "Puding Vanilla", price: 20000, qty: 0 },
+            strawberry: { name: "Puding Stroberi", price: 22000, qty: 0 }
+        };
+
+        function increment(type) {
+            const input = document.getElementById(`${type}-qty`);
+            input.value = parseInt(input.value) + 1;
+        }
+
+        function decrement(type) {
+            const input = document.getElementById(`${type}-qty`);
+            if (parseInt(input.value) > 0) {
+                input.value = parseInt(input.value) - 1;
+            }
+        }
+
+        function addToCart(type) {
+            const qty = parseInt(document.getElementById(`${type}-qty`).value);
+            if (qty > 0) {
+                cart[type].qty = qty;
+                updateCart();
+                document.getElementById(`${type}-qty`).value = 0;
+                alert(`${cart[type].name} ditambahkan ke keranjang!`);
+            } else {
+                alert('Silakan pilih jumlah yang diinginkan');
+            }
+        }
+
+        function updateCart() {
+            const cartItems = document.getElementById('cart-items');
+            const cartTotal = document.getElementById('cart-total');
+            let total = 0;
+            let hasItems = false;
+
+            cartItems.innerHTML = '';
+
+            for (const type in cart) {
+                if (cart[type].qty > 0) {
+                    hasItems = true;
+                    total += cart[type].price * cart[type].qty;
+                    const itemDiv = document.createElement('div');
+                    itemDiv.className = 'flex justify-between items-center bg-white p-3 rounded-lg';
+                    itemDiv.innerHTML = `
+                        <div>
+                            <span class="font-semibold">${cart[type].name}</span>
+                            <span class="text-sm text-gray-600">x${cart[type].qty}</span>
+                        </div>
+                        <span class="font-semibold">Rp ${(cart[type].price * cart[type].qty).toLocaleString()}</span>
+                    `;
+                    cartItems.appendChild(itemDiv);
+                }
+            }
+
+            if (hasItems) {
+                document.getElementById('total-price').textContent = `Rp ${total.toLocaleString()}`;
+                cartTotal.classList.remove('hidden');
+            } else {
+                cartItems.innerHTML = '<p class="text-gray-600 text-center">Keranjang masih kosong</p>';
+                cartTotal.classList.add('hidden');
+            }
+        }
+
+        function sendOrder() {
+            const name = document.getElementById('customer-name').value.trim();
+            const phone = document.getElementById('customer-phone').value.trim();
+            const address = document.getElementById('customer-address').value.trim();
+            
+            let hasItems = false;
+            for (const type in cart) {
+                if (cart[type].qty > 0) {
+                    hasItems = true;
+                    break;
+                }
+            }
+
+            if (!hasItems) {
+                alert('Silakan tambahkan minimal satu item ke keranjang');
+                return;
+            }
+
+            if (!name || !phone || !address) {
+                alert('Silakan lengkapi semua informasi pesanan');
+                return;
+            }
+
+            let message = `Halo! Saya ingin memesan puding:\n\n`;
+            let total = 0;
+
+            for (const type in cart) {
+                if (cart[type].qty > 0) {
+                    const itemTotal = cart[type].price * cart[type].qty;
+                    total += itemTotal;
+                    message += `${cart[type].name} x${cart[type].qty} = Rp ${itemTotal.toLocaleString()}\n`;
+                }
+            }
+
+            message += `\nTotal: Rp ${total.toLocaleString()}\n\n`;
+            message += `Nama: ${name}\n`;
+            message += `WhatsApp: ${phone}\n`;
+            message += `Alamat: ${address}\n\n`;
+            message += `Terima kasih!`;
+
+            const whatsappUrl = `https://wa.me/6281234567890?text=${encodeURIComponent(message)}`;
+            window.open(whatsappUrl, '_blank');
+        }
+
+        // Smooth scrolling for navigation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
+
